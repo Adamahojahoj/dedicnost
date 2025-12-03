@@ -1,4 +1,5 @@
-﻿using System;
+﻿/*
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -11,6 +12,8 @@ namespace Dedicnost_I3B
         public string Jmeno { get; protected set; }
         public int Vek { get; protected set; }
 
+        //konstruktor - vytvaří instanci (inicializuje) objekt
+        //inicializovat - naplnění objektu daty
         public Clovek(string Jmeno,int vek)
         {
             this.Jmeno = Jmeno;
@@ -39,3 +42,4 @@ namespace Dedicnost_I3B
         }
     }
 }
+*/
